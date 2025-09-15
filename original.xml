@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebDynpro xmlns="http://www.sap.com/wd/webdynpro">
+  <View name="MainView">
+    <Title>Customer Registration</Title>
+    <FormContainer id="mainForm">
+      
+        <FormElement>
+          <Label text="Name" />
+          <Field>
+            <InputField id="nameInput" binding="{/data/name}" tooltip="Name" />
+          </Field>
+        </FormElement>
+        <FormElement>
+          <Label text="Email" />
+          <Field>
+            <InputField id="emailInput" binding="{/data/email}" tooltip="Email" />
+          </Field>
+        </FormElement>
+        <FormElement>
+          <Label text="Phone" />
+          <Field>
+            <InputField id="phoneInput" binding="{/data/phone}" tooltip="Phone" />
+          </Field>
+        </FormElement>
+        <FormElement>
+          <Label text="Address" />
+          <Field>
+            <InputField id="addressInput" binding="{/data/address}" tooltip="Address" />
+          </Field>
+        </FormElement>
+      <FormElement>
+        <Field>
+          <Button id="submitButton" text="Submit" action="onSubmit" />
+          <Button id="cancelButton" text="Cancel" action="onCancel" />
+        </Field>
+      </FormElement>
+    </FormContainer>
+  </View>
+  <Controller name="MainViewController">
+    <Method name="onSubmit" />
+    <Method name="onCancel" />
+  </Controller>
+</WebDynpro>
